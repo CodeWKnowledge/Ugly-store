@@ -1,0 +1,165 @@
+:root {
+    --bg-main: #d0f0c0;
+    /* Dull light green */
+    --bg-sec-1: #ffffe0;
+    /* Pale yellow */
+    --bg-sec-2: #e6e6fa;
+    /* Light purple */
+    --bg-sec-3: #add8e6;
+    /* Washed-out blue */
+    --btn-bg: #ff0000;
+    /* Bright red */
+    --btn-text: #ffff00;
+    /* Yellow */
+    --text-main: #000000;
+    --text-sec: #00008b;
+    /* Dark blue */
+    --text-accent: #ff0000;
+    /* Random red emphasis */
+    --border-color: #000000;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Comic Sans MS", "Chalkboard SE", "Marker Felt", sans-serif;
+    /* Downgrade to Comic Sans if possible */
+    background-image: repeating-linear-gradient(45deg, #d0f0c0 25%, #90ee90 25%, #90ee90 50%, #d0f0c0 50%, #d0f0c0 75%, #90ee90 75%, #90ee90 100%);
+    background-size: 20px 20px;
+    color: var(--text-main);
+    line-height: 1.2;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-bottom: 5px;
+    color: red;
+    text-shadow: 2px 2px 0px yellow;
+    letter-spacing: -1px;
+}
+
+button {
+    cursor: pointer;
+    border: 4px outset gray;
+}
+
+/* Ugly Utilities */
+.blink-fast {
+    animation: blink 0.2s infinite;
+}
+
+.text-red-random {
+    color: var(--text-accent);
+    font-weight: bold;
+    text-decoration: wavy underline;
+}
+
+.bg-clash {
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    border: 10px ridge orange;
+}
+
+.font-mixed {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.align-bad {
+    text-align: right;
+    padding-left: 20px;
+}
+
+.spacing-awkward {
+    margin-top: 50px;
+    margin-bottom: 2px;
+}
+
+.border-harsh {
+    border: 5px solid blue;
+}
+
+.shadow-hard {
+    box-shadow: 10px 10px 0px 0px black;
+}
+
+.zoom-hover:hover {
+    transform: scale(1.02);
+    transition: transform 0.1s;
+}
+
+.btn-ugly {
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    font-weight: bold;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    border: 5px groove gold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.btn-ugly:hover {
+    background-color: purple;
+    color: lime;
+    border-style: ridge;
+}
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 3px double black;
+    background-color: white;
+    padding: 15px;
+    box-shadow: -10px 10px 5px rgba(0, 0, 0, 0.5);
+}
+
+.pinterest-img {
+    filter: contrast(1.2) sepia(0.2);
+    border-radius: 15px;
+    border: 3px dotted pink;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.marquee-container {
+    background: black;
+    color: lime;
+    white-space: nowrap;
+    overflow: hidden;
+    padding: 5px;
+    font-family: monospace;
+    font-size: 1.2rem;
+    border-bottom: 3px solid red;
+}
+
+.marquee-content {
+    display: inline-block;
+    animation: marquee 10s linear infinite;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
